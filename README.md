@@ -1,5 +1,5 @@
-# Lecture6
-The code and slides for lecture 6 of OIT-Intro-to-Applied-Computing
+# Design Project
+The code and slides for design-project of OIT-Intro-to-Applied-Computing
 ## Set up the environment
 ~~~
 python –version
